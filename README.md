@@ -1,8 +1,8 @@
 # The Only One Awake
 
 ![make.fun bounty](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27.svg)
-![rank](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/adithyafarhan182-bot/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/rank.svg)
-![reward](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/adithyafarhan182-bot/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/reward.svg)
+![rank](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/adithyafarhan182-bot/instant-noodles-yelp-review/rank.svg)
+![reward](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/adithyafarhan182-bot/instant-noodles-yelp-review/reward.svg)
 
 An entry for [Your Instant Noodles' One-Line Yelp Review of Your Life Choices](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27) on make.fun.
 
